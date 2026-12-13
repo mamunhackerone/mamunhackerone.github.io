@@ -1,12 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cybersecurity and bug bounty portfolio of Mamun.">
+  <meta name="theme-color" content="#07110d">
+  <title>Mamun | Cybersecurity & Bug Bounty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <h1>Welcome to My Portfolio</h1>
-    <p>My website is working!</p>
+  <div class="scanline" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Mamun home"><span class="brand-mark">M</span><span>MAMUN<span class="green">.SEC</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#focus">Expertise</a><a href="#work">Research</a><a href="#contact" class="nav-cta">Contact <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> CYBERSECURITY • BUG BOUNTY</div>
+        <p class="hero-kicker">Hello, I'm Mamun.</p>
+        <h1>Finding weaknesses.<br><span class="gradient-text">Building safer</span> systems.</h1>
+        <p class="hero-intro">I'm developing my skills in cybersecurity and web application security, with a focus on ethical testing, responsible disclosure, and helping make digital products safer.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#work">Explore my work <span>↘</span></a><a class="button button-ghost" href="#contact">Get in touch</a></div>
+        <div class="hero-meta"><span><i class="dot"></i> Ethical security research</span><span>Open to learning & collaboration</span></div>
+      </div>
+      <div class="terminal-card" aria-label="Decorative terminal illustration">
+        <div class="terminal-top"><div class="terminal-dots"><i></i><i></i><i></i></div><span>research-session.sh</span><span class="terminal-lock">▣</span></div>
+        <div class="terminal-body">
+          <p class="terminal-muted">mamun@sec-lab:~$ <span class="terminal-command">whoami</span></p>
+          <p class="terminal-output">ethical_security_researcher</p>
+          <p class="terminal-muted">mamun@sec-lab:~$ <span class="terminal-command">cat mission.txt</span></p>
+          <p class="terminal-output">Learn. Test ethically.<br>Document. Disclose responsibly.</p>
+          <p class="terminal-muted">mamun@sec-lab:~$ <span class="terminal-command">echo $STATUS</span></p>
+          <p class="terminal-success">[+] ALWAYS LEARNING<span class="cursor">_</span></p>
+        </div>
+        <div class="terminal-footer"><span>● SYSTEM READY</span><span>LOCAL LAB / AUTHORIZED ONLY</span></div>
+      </div>
+      <div class="hero-grid" aria-hidden="true"></div>
+    </section>
+
+    <section class="ticker" aria-label="Areas of interest"><div>WEB SECURITY <b>✳</b> BUG BOUNTY <b>✳</b> VULNERABILITY RESEARCH <b>✳</b> RESPONSIBLE DISCLOSURE <b>✳</b> WEB SECURITY <b>✳</b> BUG BOUNTY <b>✳</b></div></section>
+
+    <section class="content-section section-wrap" id="about">
+      <div class="section-label">01 / ABOUT</div>
+      <div class="section-main">
+        <h2>Curiosity is the<br><span class="muted-heading">start of security.</span></h2>
+        <div class="about-grid">
+          <p class="large-copy">I’m interested in understanding how web applications work, where they can fail, and how those issues can be fixed. My approach is grounded in continuous learning, careful testing, clear documentation, and respect for program scope.</p>
+          <div class="principles">
+            <div><span>01</span><p><strong>Think critically</strong><small>Understand the system before testing it.</small></p></div>
+            <div><span>02</span><p><strong>Test ethically</strong><small>Only assess systems where I have permission.</small></p></div>
+            <div><span>03</span><p><strong>Share responsibly</strong><small>Explain impact and remediation clearly.</small></p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="focus">
+      <div class="section-label">02 / EXPERTISE</div>
+      <div class="section-main">
+        <h2>Areas I’m <span class="muted-heading">exploring.</span></h2>
+        <p class="section-description">A learning-focused overview. Update these areas to match the tools and techniques you can confidently demonstrate.</p>
+        <div class="skill-grid">
+          <article class="skill-card"><span class="card-index">01</span><div class="skill-icon">⌘</div><h3>Web Application Security</h3><p>HTTP fundamentals, authentication concepts, sessions, access control, and common web risks.</p><div class="tags"><span>HTTP</span><span>OWASP</span><span>Web</span></div></article>
+          <article class="skill-card"><span class="card-index">02</span><div class="skill-icon">⌁</div><h3>Bug Bounty Methodology</h3><p>Program scope, asset understanding, safe validation, evidence collection, and report writing.</p><div class="tags"><span>Recon</span><span>Scope</span><span>Reporting</span></div></article>
+          <article class="skill-card"><span class="card-index">03</span><div class="skill-icon">⌬</div><h3>Security Tools & Labs</h3><p>Building practical experience in controlled labs and authorized testing environments.</p><div class="tags"><span>Linux</span><span>Burp Suite</span><span>Labs</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section section-wrap" id="work">
+      <div class="section-label">03 / RESEARCH</div>
+      <div class="section-main">
+        <h2>Learning in public.<br><span class="muted-heading">Research with purpose.</span></h2>
+        <p class="section-description">Add your real lab write-ups, CTF solutions, security projects, or publicly disclosed findings here. Never publish private program data or details that could enable exploitation.</p>
+        <div class="work-list">
+          <article class="work-item"><div class="work-number">01</div><div><span class="work-type">LAB PROJECT / ADD YOUR DETAILS</span><h3>Web security lab notes</h3><p>Document a legal practice-lab exercise: objective, safe methodology, what you learned, and the defensive takeaway.</p></div><span class="work-arrow">↗</span></article>
+          <article class="work-item"><div class="work-number">02</div><div><span class="work-type">WRITE-UP / ADD YOUR DETAILS</span><h3>Vulnerability research write-up</h3><p>Share a sanitized, authorized report or educational analysis. Include only information approved for public release.</p></div><span class="work-arrow">↗</span></article>
+          <article class="work-item"><div class="work-number">03</div><div><span class="work-type">CTF / ADD YOUR DETAILS</span><h3>Capture-the-flag learning</h3><p>Summarize a challenge, the concepts practiced, and the lessons you can apply to secure development.</p></div><span class="work-arrow">↗</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <div class="section-label">04 / CONTACT</div>
+      <div class="contact-panel">
+        <div><p class="eyebrow">HAVE A PROJECT OR IDEA?</p><h2>Let’s make the<br><span class="gradient-text">web safer.</span></h2><p class="contact-copy">For collaboration, learning opportunities, or responsible security discussions, reach out.</p></div>
+        <div class="contact-links">
+          <!-- Replace the example email and profile URLs with your own before publishing. -->
+          <a href="mailto:YOUR_EMAIL@example.com">Email me <span>↗</span></a>
+          <a href="https://github.com/mamunhackerone" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn <span>↗</span></a>
+          <p class="contact-note">Remember to replace the placeholder email and add your actual profile links.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">M</span><span>MAMUN<span class="green">.SEC</span></span></a><p>Built with curiosity. Practiced with permission.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+  <script src="js/script.js"></script>
 </body>
 </html>
